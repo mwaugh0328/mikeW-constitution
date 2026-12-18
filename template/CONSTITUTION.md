@@ -75,7 +75,11 @@ more specific repository instructions override these defaults.
 - A new workflow governs new work. Converting existing artifacts that already run is a separate task and needs its own authorization.
 
 ## 9. Specific to this repository
-*Everything above is portable. Replace this section when reusing the constitution elsewhere.*
+*Everything above is portable. What is specific to this repository is in `AGENTS.md`; this file stays the same in every repository.*
 
 
 ---
+
+Adapted from the Clanker Constitution v2026.08.11, © 2026 Kenn Software LLC, licensed under
+[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Original: https://github.com/kenn-io/constitution.
+Modified: sections 2 and 4 extended, section 3 rewritten, sections 8 and 9 added.

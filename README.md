@@ -46,3 +46,15 @@ or edited copy. To bring it up to date, delete that copy and run the installer a
 
 Edit `template/CONSTITUTION.md` here, commit, and push. Projects keep the copy they were given until you
 replace it, so a change reaches an existing project only when you update that project.
+
+## Where the constitution comes from
+
+`template/CONSTITUTION.md` builds on the [Clanker Constitution](https://github.com/kenn-io/constitution),
+release `v2026.08.11`, © 2026 Kenn Software LLC, licensed under
+[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). It is a modified version, not the canonical one:
+
+- Sections 1, 5, 6, and 7 are the original's.
+- Sections 2 and 4 are the original's, lightly edited and extended with rules about reporting a discovery
+  before acting on it and making the smallest edit that satisfies a request.
+- Section 3, "Work step by step", replaces the original's "Finish the job".
+- Sections 8 and 9 are new.
